@@ -1,7 +1,7 @@
 # Student Study Hub
 
 **Project topic:** Student Study Hub (same topic for every team)  
-**Team members:** Justin Duke and Skyler 
+**Team members:** Justin Duke and Skyler Gushulak
 **Repository URL:** [\[add GitHub link\]](https://github.com/MooseLTTV/Justin-Skyler-Final-Project)
 
 ## Purpose
