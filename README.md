@@ -1,8 +1,8 @@
 # Student Study Hub
 
 **Project topic:** Student Study Hub (same topic for every team)  
-**Team members:** [Student A] and [Student B]  
-**Repository URL:** [add GitHub link]
+**Team members:** Justin Duke and Skyler Gushulak
+**Repository URL:** [\[add GitHub link\]](https://github.com/MooseLTTV/Justin-Skyler-Final-Project)
 
 ## Purpose
 This small website is a practice artifact for collaborative Git and GitHub workflows. Visual sophistication is not graded.
@@ -32,8 +32,21 @@ If your repository or GitHub Project board is private, grant the instructor acce
 - Do any `git revert` demonstration on a separate branch, and merge through a reviewed PR.
 
 ## Release
-**Version:** [add tag when released]  
-**Summary:** [describe finished changes]
+**Version:** 
+**Summary:** 
+Completed the three-page Student Study Hub website.
+
+Managed development tasks through GitHub Issues and GitHub Projects.
+
+Used branches and reviewed pull requests for collaborative development.
+
+Demonstrated supplementary Git operations.
+
+Completed a hotfix to replace placeholder learning resources with functional educational links.
+
+Prepared the website for final release and submission.
 
 ## Sources (if applicable)
 Add URLs for any facts/images/content drawn from other sources. Do not include copyrighted materials without permission.
+- [Stack Overflow](https://stackoverflow.com/)
+- [Khan Academy](https://www.khanacademy.org/)
